@@ -1,0 +1,20 @@
+{
+  "id": "synthetic-album",
+  "title": "Synthetic Album",
+  "artist": {
+    "name": "Fixture Ensemble"
+  },
+  "tracks": {
+    "total": 2,
+    "items": [
+      {
+        "id": "synthetic-qobuz-track",
+        "title": "Synthetic Tide",
+        "duration": 180,
+        "isrc": "USABC2400002",
+        "streamable": true
+      },
+      null
+    ]
+  }
+}
